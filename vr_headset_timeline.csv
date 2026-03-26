@@ -1,0 +1,24 @@
+year,headset,manufacturer,type,platform,notable
+2016,Oculus Rift CV1,Oculus/Meta,tethered,SteamVR/Oculus Store,First consumer Oculus - launched modern VR era
+2016,HTC Vive,HTC/Valve,tethered,SteamVR,First SteamVR headset - room-scale VR
+2016,PlayStation VR,Sony,tethered,PlayStation,Console VR - separate ecosystem
+2017,Samsung Odyssey,Samsung,tethered,Windows MR/SteamVR,Windows Mixed Reality platform
+2018,HTC Vive Pro,HTC,tethered,SteamVR,Premium upgrade - enterprise focus
+2018,Oculus Go,Oculus/Meta,standalone,Oculus Store,First standalone Meta headset - limited 3DOF
+2018,Lenovo Mirage Solo,Lenovo,standalone,Daydream,Google Daydream - discontinued platform
+2019,Valve Index,Valve,tethered,SteamVR,Premium PC VR - last major Valve headset to date
+2019,Oculus Rift S,Oculus/Meta,tethered,SteamVR/Oculus Store,Final tethered Oculus headset
+2019,Oculus Quest 1,Oculus/Meta,standalone,Oculus Store,INFLECTION POINT - first mainstream 6DOF standalone
+2019,HTC Vive Cosmos,HTC,tethered,SteamVR,Inside-out tracking for PC VR
+2020,Meta Quest 2,Meta,standalone,Meta Store (+ PC via Link),MARKET SHIFT - 20M+ units sold - biggest-selling VR headset ever
+2020,HP Reverb G2,HP/Valve/Microsoft,tethered,Windows MR/SteamVR,Last major PC-only VR headset launched
+2021,HTC Vive Focus 3,HTC,standalone,Vive Business,Enterprise standalone
+2022,Meta Quest Pro,Meta,standalone,Meta Store (+ PC via Link),Mixed reality - enterprise-priced ($1500)
+2022,Pico 4,ByteDance/Pico,standalone,Pico Store,Quest competitor - strong in Asia/Europe
+2023,Meta Quest 3,Meta,standalone,Meta Store (+ PC via Link),Full colour mixed reality - mainstream standalone
+2023,PlayStation VR2,Sony,tethered,PlayStation (later SteamVR),Tethered to PS5 - later added PC/SteamVR support
+2023,HTC Vive XR Elite,HTC,standalone,SteamVR/Vive,Hybrid standalone/PC
+2024,Meta Quest 3S,Meta,standalone,Meta Store (+ PC via Link),Budget standalone MR - $299
+2024,Apple Vision Pro,Apple,standalone,visionOS,Spatial computing - $3499 - production halted 2025
+2024,Pico 4 Ultra,ByteDance/Pico,standalone,Pico Store,Mixed reality upgrade
+2024,HTC Vive Focus Vision,HTC,standalone,SteamVR/Vive,Hybrid standalone + PC VR streaming
